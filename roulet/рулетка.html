@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>MLBB Колесо Фортуны</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<h1>🎡 MLBB Колесо Фортуны</h1>
+<div class="layout">
+
+    <div class="left">
+        <div class="wheel-container">
+            <canvas id="wheel"></canvas>
+            <div class="arrow"></div>
+        </div>
+
+        <button onclick="spin()">SPIN</button>
+    </div>
+
+    <div class="right">
+        <div class="result">
+            <img id="heroIcon" src="" alt="">
+            <h2 id="heroName"></h2>
+        </div>
+    </div>
+
+</div>
+
+<script src="script.js"></script>
+<canvas id="particles"></canvas>
+</body>
+</html>

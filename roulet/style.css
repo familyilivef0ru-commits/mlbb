@@ -1,0 +1,71 @@
+body {
+    margin: 0;
+    font-family: Arial, sans-serif;
+    background: radial-gradient(circle, #1e1e2f, #0f0f1a);
+    color: white;
+    text-align: center;
+}
+
+h1 {
+    margin-top: 15px;
+}
+
+.wheel-container {
+    position: relative;
+    width: 90vw;
+    max-width: 400px;
+    margin: 20px auto;
+}
+
+canvas {
+    width: 100%;
+    height: auto;
+}
+    @media (min-width: 768px) {
+    button {
+        font-size: 18px;
+    }
+}
+#particles {
+    position: fixed;
+    inset: 0;
+    pointer-events: none;
+}
+body.dark {
+    background: radial-gradient(circle, #000, #000);
+}
+.arrow {
+    position: absolute;
+    top: -10px;
+    left: 50%;
+    transform: translateX(-50%);
+    width: 0;
+    height: 0;
+    border-left: 15px solid transparent;
+    border-right: 15px solid transparent;
+    border-bottom: 25px solid red;
+}
+
+button {
+    margin-top: 15px;
+    padding: 15px 50px;
+    font-size: 22px;
+    background: gold;
+    border: none;
+    border-radius: 12px;
+}
+
+.result {
+    margin-top: 20px;
+}
+
+.result img {
+    width: 100px;
+    height: 100px;
+    border-radius: 50%;
+    border: 3px solid gold;
+    background: #000;
+}
+
+
+
